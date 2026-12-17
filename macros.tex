@@ -1,0 +1,46 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%  macros.tex -- your own commands, loaded by main.tex after the class
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% ===========================================================================
+% 1. Names of codes, models, etc.
+% ===========================================================================
+% \texorpdfstring avoids hyperref errors when the macro is used in a
+% chapter or section title. Example:
+\newcommand{\mycode}{\texorpdfstring{\texttt{MyCode}}{MyCode}}
+
+% ===========================================================================
+% 2. Calligraphic and blackboard letters
+% ===========================================================================
+% NOTE: \H, \L, \O, \P and \S are redefined below, which overrides the
+% standard accent/letter/symbol commands with those names.
+\newcommand{\A}{\mathcal{A}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\D}{\mathbb{D}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\F}{\mathcal{F}}
+\newcommand{\G}{\mathcal{G}}
+\renewcommand{\H}{\mathcal{H}}
+\newcommand{\K}{\mathcal{K}}
+\renewcommand{\L}{\mathcal{L}}
+\newcommand{\M}{\mathcal{M}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\O}{\mathcal{O}}
+\renewcommand{\P}{\mathbb{P}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\renewcommand{\S}{\mathcal{S}}
+\newcommand{\T}{\mathcal{T}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\1}{\mathbf{1}}
+
+% ===========================================================================
+% 3. Notation specific to your field
+% ===========================================================================
+% \newcommand{\mpls}{M^2_\text{Pl}}
+
+% ===========================================================================
+% 4. Editing helpers
+% ===========================================================================
+% Highlight text that still needs work: \todo{...}
+\newcommand{\todo}[1]{\textcolor{blue!60}{#1}}

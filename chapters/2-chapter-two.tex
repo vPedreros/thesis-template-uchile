@@ -1,0 +1,41 @@
+\chapter{Methods \& Results}
+\label{ch:results}
+
+Write a short paragraph presenting what this chapter covers. You can refer back to earlier material, such as \cref{sec:first} or \cref{eq:example}.
+
+\section{Tables}
+
+Table captions are placed above the table.
+
+\begin{table}[ht]
+\centering
+\caption{A caption for the table.}
+\label{tab:example}
+\begin{tabular}{llll}
+\hline
+ Parameter & min & reference & max \\
+\hline
+$a$ & 0.1 & 0.2 & 0.3 \\
+$b$ & 1.0 & 2.0 & 3.0 \\
+$c$ & $-1.0$ & 0.0 & 1.0 \\
+\hline
+\end{tabular}
+\end{table}
+
+\Cref{tab:example} shows how to reference a table at the start of a sentence (\verb|\Cref|).
+
+\section{Lists}
+
+Lists have tighter paragraph spacing than the main text:
+\begin{itemize}
+    \item First item.
+    \item Second item.
+\end{itemize}
+\begin{enumerate}
+    \item First step.
+    \item Second step.
+\end{enumerate}
+
+\section{Discussion}
+
+Discuss your results here. Text that still needs work can be \todo{highlighted like this} with the \verb|\todo| command defined in \texttt{macros.tex}.

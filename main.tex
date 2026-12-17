@@ -1,0 +1,29 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%  main.tex -- compile this file:  latexmk -pdf main.tex
+%%
+%%  Class options:  english (omit for Spanish), contnum / nocontnum
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[english]{thesis}
+
+\input{macros.tex}   % your own commands and shortcuts
+
+\begin{document}
+	\frontmatter
+		\input{frontmatter.tex}   % title page, abstract, resumen, acknowledgements, ToC
+
+	\mainmatter
+		\input{chapters/0-introduction.tex}
+		\input{chapters/1-chapter-one.tex}
+		\input{chapters/2-chapter-two.tex}
+		\input{chapters/3-conclusions.tex}
+
+	% Remove "prenote=iadeclaration," if you do not need the AI-use note
+	\printbibliography[prenote=iadeclaration,heading=bibintoc]
+
+	\begin{annexes}
+		% The first annex must be loaded with \inputfirstannex
+		\inputfirstannex{annexes/A-annex.tex}
+		\input{annexes/B-annex.tex}
+	\end{annexes}
+
+\end{document}

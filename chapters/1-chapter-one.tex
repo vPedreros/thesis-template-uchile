@@ -1,0 +1,52 @@
+\chapter{Theoretical Background}
+\label{ch:background}
+
+Write a short paragraph presenting what this chapter covers.
+
+\section{A Section}
+\label{sec:first}
+
+Equations are numbered and can be referenced with \verb|\cref|, which adds the word ``Equation'' automatically, as in \cref{eq:example}:
+\begin{equation}
+    \mathcal{S} = \int \dd[4]{x}\, \sqrt{-g}\, \L(g_{\mu\nu}, \phi),
+    \label{eq:example}
+\end{equation}
+where the \texttt{physics} package provides \verb|\dd|, \verb|\dv|, \verb|\pdv|, \verb|\qty| and similar commands. Aligned systems use \texttt{align}:
+\begin{align}
+    \dv{x}{t} &= v, \label{eq:system-a}\\
+    \dv{v}{t} &= -\omega^2 x. \label{eq:system-b}
+\end{align}
+Ranges of references are printed with a dash: \cref{eq:system-a,eq:system-b}.
+
+\subsection{A Subsection}
+
+Theorem-like environments are numbered by chapter.
+
+\begin{definition}
+    \label{def:example}
+    A \emph{definition} is written in the \texttt{definition} environment.
+\end{definition}
+
+\begin{theo}
+    \label{thm:example}
+    Theorems use \texttt{theo}; corollaries, lemmas and propositions use \texttt{cor}, \texttt{lema} and \texttt{prop}.
+\end{theo}
+
+\begin{proof}
+    Proofs end with a square.
+\end{proof}
+
+\subsubsection{A Subsubsection}
+
+Subsubsections are numbered and listed in the table of contents.
+
+\section{Figures}
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.6\textwidth]{imgs/example-figure.pdf}
+    \caption[Short caption for the list of figures.]{A caption for the figure. The optional argument in square brackets sets a shorter text for the list of figures.}
+    \label{fig:example}
+\end{figure}
+
+Reference figures with \verb|\cref{fig:example}|, which gives \cref{fig:example}.
