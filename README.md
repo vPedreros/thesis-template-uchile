@@ -1,5 +1,7 @@
 # Thesis Template — FCFM, Universidad de Chile
 
+[![Open in Overleaf](https://img.shields.io/badge/Open%20in-Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)](https://www.overleaf.com/docs?snip_uri=https%3A%2F%2Fgithub.com%2FvPedreros%2Fthesis-template-uchile%2Farchive%2Frefs%2Fheads%2Fmain.zip&engine=pdflatex)
+
 A ready-to-use LaTeX template for a **tesis de grado** (Magíster/Doctorado) or a
 **memoria de título** at the Facultad de Ciencias Físicas y Matemáticas (FCFM),
 Universidad de Chile.
@@ -32,18 +34,34 @@ Tomás Ahumada and Aidan Hogan. Released under the MIT License (see `LICENSE`).
 
 The easiest way to use this template; nothing to install.
 
-1. Go to [overleaf.com](https://www.overleaf.com) → **New Project** → **Upload Project**.
-2. Upload the `.zip` file of this template.
-3. Open **Menu** (top left) and check:
-   - **Compiler:** `pdfLaTeX` (LuaLaTeX and XeLaTeX also work)
-   - **Main document:** `main.tex`
-4. Click **Recompile**. You should see a sample thesis with placeholder text.
+1. Click the button (log in to Overleaf if asked):
+
+   [![Open in Overleaf](https://img.shields.io/badge/Open%20in-Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)](https://www.overleaf.com/docs?snip_uri=https%3A%2F%2Fgithub.com%2FvPedreros%2Fthesis-template-uchile%2Farchive%2Frefs%2Fheads%2Fmain.zip&engine=pdflatex)
+
+2. Overleaf creates a new project in your account with a copy of the template
+   and compiles it. You should see a sample thesis with placeholder text.
+3. Rename the project (click its name at the top) and start editing.
+
+The copy is yours: changes you make don't affect this repository, and later
+updates to the template don't affect your project.
+
+**If the button doesn't work:** click the green **Code** button on this GitHub
+page → **Download ZIP**, then in Overleaf go to **New Project → Upload Project**
+and select the zip. Check under **Menu** that the **Compiler** is `pdfLaTeX` and
+the **Main document** is `main.tex`.
 
 Overleaf runs the bibliography tool (biber) for you automatically.
 
 ---
 
 ## 2. Quick start (your own computer)
+
+Get a copy of the template in one of these ways:
+
+- Click **Use this template → Create a new repository** on this GitHub page
+  (gives you your own repository), or
+- `git clone https://github.com/vPedreros/thesis-template-uchile.git my-thesis`, or
+- **Code → Download ZIP** and unzip it.
 
 ### What you need
 
